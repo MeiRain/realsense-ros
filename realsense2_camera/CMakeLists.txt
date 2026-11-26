@@ -338,7 +338,9 @@ else()
         "use_lifecycle_node: false\n")
 endif()
 
-install(FILES "${CMAKE_BINARY_DIR}/global_settings.yaml"
+install(FILES
+    "${CMAKE_BINARY_DIR}/global_settings.yaml"
+    config/d435i.yaml
     DESTINATION share/${PROJECT_NAME}/config)
 
 target_link_libraries(${PROJECT_NAME}
